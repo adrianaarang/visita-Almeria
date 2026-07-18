@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Almería, la luz del sur</title>
+<meta name="description" content="Guía de Almería: playas, pueblos y restaurantes que merece la pena descubrir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="site-header" id="top">
+  <a class="brand" href="#top">
+    <svg class="indalo-mark" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M12 10 C 12 4, 48 4, 48 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="30" y1="10" x2="30" y2="20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="30" cy="26" r="5" stroke="currentColor" stroke-width="2.5"/>
+      <line x1="30" y1="31" x2="30" y2="48" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="30" y1="36" x2="18" y2="44" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="30" y1="36" x2="42" y2="44" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="30" y1="48" x2="20" y2="56" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="30" y1="48" x2="40" y2="56" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    <span>Almería a mano</span>
+  </a>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="site-nav" id="siteNav">
+    <a href="#playas">Playas</a>
+    <a href="#pueblos">Pueblos</a>
+    <a href="#restaurantes">Restaurantes</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <svg class="hero-illustration" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#bfe0ec"/>
+          <stop offset="1" stop-color="#eaf3f0"/>
+        </linearGradient>
+        <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="var(--turquesa)"/>
+          <stop offset="0.55" stop-color="var(--mar-fondo)"/>
+          <stop offset="1" stop-color="var(--mar)"/>
+        </linearGradient>
+
+        <pattern id="wave1" width="220" height="46" patternUnits="userSpaceOnUse">
+          <path d="M0,26 Q55,10 110,26 T220,26" fill="none" stroke="rgba(255,255,255,0.30)" stroke-width="3"/>
+          <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="-220 0" dur="9s" repeatCount="indefinite"/>
+        </pattern>
+        <pattern id="wave2" width="180" height="40" patternUnits="userSpaceOnUse">
+          <path d="M0,20 Q45,34 90,20 T180,20" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2.5"/>
+          <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="180 0" dur="7s" repeatCount="indefinite"/>
+        </pattern>
+        <pattern id="wave3" width="260" height="34" patternUnits="userSpaceOnUse">
+          <path d="M0,17 Q65,3 130,17 T260,17" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+          <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="-260 0" dur="13s" repeatCount="indefinite"/>
+        </pattern>
+
+        <clipPath id="waterClip"><rect x="0" y="418" width="1200" height="282"/></clipPath>
+      </defs>
+
+      <rect width="1200" height="700" fill="url(#skyGrad)"/>
+
+      <path d="M0,360 C 160,330 260,395 400,365 C 560,332 680,388 860,355 C 980,332 1100,368 1200,345 L1200,430 L0,430 Z" fill="#8fb3ba" opacity="0.55"/>
+
+      <path d="M40,430 C 40,370 62,330 96,330 C 130,330 152,368 154,430 Z" fill="var(--tierra)"/>
+      <path d="M40,430 C 40,380 58,344 90,336 C 78,360 74,398 82,430 Z" fill="#5c5140" opacity="0.5"/>
+
+      <path d="M980,430 C 978,300 1010,232 1058,220 C 1092,212 1128,238 1130,270 C 1132,300 1108,308 1096,296 C 1100,340 1076,430 1074,430 Z" fill="var(--tierra)"/>
+      <path d="M980,430 C 978,340 995,270 1030,236 C 1010,280 1006,360 1012,430 Z" fill="#5c5140" opacity="0.45"/>
+
+      <rect x="0" y="418" width="1200" height="282" fill="url(#waterGrad)"/>
+      <g clip-path="url(#waterClip)">
+        <rect x="0" y="418" width="1200" height="282" fill="url(#wave3)"/>
+        <rect x="0" y="418" width="1200" height="282" fill="url(#wave1)"/>
+        <rect x="0" y="418" width="1200" height="282" fill="url(#wave2)"/>
+        <ellipse cx="230" cy="500" rx="60" ry="10" fill="rgba(255,255,255,0.25)"><animate attributeName="opacity" values="0.1;0.4;0.1" dur="4s" repeatCount="indefinite"/></ellipse>
+        <ellipse cx="760" cy="560" rx="80" ry="12" fill="rgba(255,255,255,0.2)"><animate attributeName="opacity" values="0.35;0.1;0.35" dur="5s" begin="1s" repeatCount="indefinite"/></ellipse>
+        <ellipse cx="500" cy="610" rx="70" ry="10" fill="rgba(255,255,255,0.2)"><animate attributeName="opacity" values="0.15;0.35;0.15" dur="6s" begin="2s" repeatCount="indefinite"/></ellipse>
+      </g>
+
+      <path d="M0,600 Q120,580 240,598 T480,596 T720,600 T960,594 T1200,600 L1200,700 L0,700 Z" fill="var(--arena)"/>
+    </svg>
+    <div class="hero-scrim"></div>
+
+    <div class="walking-indalo">
+      <svg class="indalo-walk-figure" viewBox="0 0 261.60098 354.43826" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g transform="translate(-332.05666,-486.57163)">
+          <path fill="currentColor" d="M 462.85715,486.69742 C 390.72491,486.69742 332.18245,541.25352 332.18245,608.47177 L 332.18245,627.99749 L 452.00986,627.99749 L 452.00986,723.17564 L 447.4288,728.10002 L 447.69876,728.33414 L 332.77144,826.46219 L 346.19558,840.88409 L 462.85715,741.27326 L 579.51873,840.88409 L 592.94286,826.46219 L 478.01555,728.33414 L 478.28551,728.10002 L 472.65735,722.05186 L 472.65735,627.99749 L 593.53184,627.99749 L 593.53184,608.47177 C 593.53186,541.25351 534.98937,486.69742 462.85715,486.69742 z M 462.85715,504.79501 C 524.26965,504.79501 574.11961,551.24297 574.11961,608.47177 C 552.86645,608.95331 514.12782,609.47929 472.65735,609.63457 L 472.65735,587.8925 C 484.31457,584.02181 492.6913,573.44184 492.6913,561.00755 C 492.6913,545.29853 479.32388,532.55399 462.85715,532.554 C 446.39043,532.554 433.0312,545.29853 433.03119,561.00755 C 433.03119,573.06673 440.90097,583.38348 452.00986,587.5257 L 452.00986,609.67359 C 415.58308,609.69242 378.90912,609.38624 351.60286,608.47177 C 351.60286,551.24297 401.44464,504.79501 462.85715,504.79501 z "/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="hero-copy">
+      <p class="eyebrow">Una guía hecha a mano</p>
+      <h1>Almería, donde<br>el sol pasa<br>el invierno.</h1>
+      <p class="hero-sub">Almería tiene desierto, mar y pueblos blancos a quince minutos unos de otros. Aquí vas a encontrar los rincones que merece la pena parar a ver &mdash; con lo justo para no perdértelos.</p>
+      <a class="scroll-cue" href="#playas">
+        <span>Explorar</span>
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 4 L12 20 M6 14 L12 20 L18 14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <section class="playas" id="playas">
+    <div class="section-head">
+      <p class="teaser-tag">01 &middot; Playas</p>
+      <h2>Nueve playas que merece la pena buscar</h2>
+      <p>Del Cabo de Gata a Rodalquilar. Aquí tienes cómo se llega, cuánto cuesta el sendero y qué te vas a encontrar &mdash; para que decidas antes de calzarte las deportivas.</p>
+    </div>
+
+    <div class="beach-grid">
+
+      <article class="beach-card has-photo">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Playa de los Muertos">
+          <img class="beach-photo active" src="assets/playas/muertos1.jpg" alt="Playa de los Muertos, agua turquesa entre rocas">
+          <img class="beach-photo" src="assets/playas/muertos2.jpg" alt="Playa de los Muertos con la roca central">
+          <div class="beach-media-scrim"></div>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <h3>Playa de los Muertos</h3>
+          <p class="beach-loc">Carboneras</p>
+          <p class="beach-desc">Playa salvaje de casi 1 km en el Cabo de Gata-Níjar. Cantos rodados y agua turquesa transparente, sin chiringuitos. La bajada es fácil; la vuelta, cuesta arriba todo el rato.</p>
+          <div class="beach-stats">
+            <span class="stat"><strong>Dificultad</strong>Media-alta</span>
+            <span class="stat"><strong>Distancia</strong>700 m · 15-20 min</span>
+            <span class="stat"><strong>Parking</strong>5-6 €/día</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="beach-card has-photo">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Cala de Enmedio">
+          <img class="beach-photo active" src="assets/playas/enmedio1.jpg" alt="Piscina natural turquesa en Cala de Enmedio">
+          <img class="beach-photo" src="assets/playas/enmedio2.jpg" alt="Vista aérea de Cala de Enmedio">
+          <div class="beach-media-scrim"></div>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <h3>Cala de Enmedio</h3>
+          <p class="beach-loc">Níjar</p>
+          <p class="beach-desc">Cala virgen y muy tranquila de 130 m, con dunas fosilizadas de fondo. Agua cristalina y en calma, de las mejores de la zona para snorkel.</p>
+          <div class="beach-stats">
+            <span class="stat"><strong>Dificultad</strong>Media</span>
+            <span class="stat"><strong>Distancia</strong>2 km desde Agua Amarga (30-40 min) · 1 km desde Cala del Plomo (15-20 min)</span>
+            <span class="stat"><strong>Parking</strong>Gratis</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="beach-card has-photo">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Playa de Mónsul">
+          <img class="beach-photo active" src="assets/playas/monsul1.jpg" alt="Playa de Mónsul con arena dorada">
+          <img class="beach-photo" src="assets/playas/monsul2.jpg" alt="La Peineta, roca volcánica de Mónsul">
+          <div class="beach-media-scrim"></div>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <h3>Playa de Mónsul</h3>
+          <p class="beach-loc">San José, Cabo de Gata</p>
+          <p class="beach-desc">Arena dorada de origen volcánico y La Peineta, la roca que salió en <em>Indiana Jones y la última cruzada</em>. En verano el acceso en coche se regula por aforo.</p>
+          <div class="beach-stats">
+            <span class="stat"><strong>Dificultad</strong>Muy fácil</span>
+            <span class="stat"><strong>Distancia</strong>300 m · 5 min</span>
+            <span class="stat"><strong>Parking</strong>6 €/vehículo en temporada regulada</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="beach-card has-photo">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Playa de los Genoveses">
+          <img class="beach-photo active" src="assets/playas/genoveses1.jpg" alt="Vista aérea de Playa de los Genoveses">
+          <img class="beach-photo" src="assets/playas/genoveses2.jpg" alt="Costa de Playa de los Genoveses">
+          <div class="beach-media-scrim"></div>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <h3>Playa de los Genoveses</h3>
+          <p class="beach-loc">San José, Cabo de Gata</p>
+          <p class="beach-desc">Mismo acceso y horario regulado que Mónsul, pero con menos gente, árboles y zona de picnic.</p>
+          <div class="beach-stats">
+            <span class="stat"><strong>Dificultad</strong>Muy fácil</span>
+            <span class="stat"><strong>Distancia</strong>150 m · 2-5 min</span>
+            <span class="stat"><strong>Parking</strong>6 €/vehículo, mismo sistema que Mónsul</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="beach-card has-photo">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Cala de las Sirenas">
+          <img class="beach-photo active" src="assets/playas/sirenas1.jpg" alt="Arrecife de las Sirenas junto a la cala">
+          <img class="beach-photo" src="assets/playas/sirenas2.jpg" alt="Bañistas en las pozas de Cala de las Sirenas">
+          <div class="beach-media-scrim"></div>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <h3>Cala de las Sirenas</h3>
+          <p class="beach-loc">Cabo de Gata (junto al faro)</p>
+          <p class="beach-desc">Cala pequeña y salvaje junto al Arrecife de las Sirenas, increíble para bucear por la claridad del agua y los fondos volcánicos. El acceso es entre piedras, así que conviene llevar escarpines.</p>
+          <div class="beach-stats">
+            <span class="stat"><strong>Dificultad</strong>Media</span>
+            <span class="stat"><strong>Distancia</strong>200 m · 5-10 min bajada, 10-15 min subida</span>
+            <span class="stat"><strong>Parking</strong>Gratis (10-12 plazas)</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="beach-card has-photo">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Playa de la Fabriquilla">
+          <img class="beach-photo active" src="assets/playas/fabriquilla1.jpg" alt="Playa de la Fabriquilla">
+          <img class="beach-photo" src="assets/playas/fabriquilla2.jpg" alt="Costa de la Fabriquilla, Cabo de Gata">
+          <div class="beach-media-scrim"></div>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <h3>Playa de la Fabriquilla</h3>
+          <p class="beach-loc">Cabo de Gata</p>
+          <p class="beach-desc">La playa más accesible de la zona: se llega casi hasta la arena en coche. Bares cerca y punto habitual de salida en kayak hacia el Arrecife de las Sirenas.</p>
+          <div class="beach-stats">
+            <span class="stat"><strong>Dificultad</strong>Muy fácil</span>
+            <span class="stat"><strong>Distancia</strong>20-100 m · 1-2 min</span>
+            <span class="stat"><strong>Parking</strong>Gratis</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="beach-card has-photo">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Cala de San Pedro">
+          <img class="beach-photo active" src="assets/playas/sanpedro1.jpg" alt="Cala de San Pedro entre montañas">
+          <img class="beach-photo" src="assets/playas/sanpedro2.jpg" alt="Costa de Cala de San Pedro, Las Negras">
+          <div class="beach-media-scrim"></div>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <h3>Cala de San Pedro</h3>
+          <p class="beach-loc">Las Negras</p>
+          <p class="beach-desc">Cala virgen con ambiente alternativo, junto a las ruinas del Castillo de San Pedro y un pequeño palmeral. Muy buena para snorkel.</p>
+          <div class="beach-stats">
+            <span class="stat"><strong>Dificultad</strong>Media</span>
+            <span class="stat"><strong>Distancia</strong>4 km andando (1 h) o 10-15 min en barco (~15 € ida y vuelta)</span>
+            <span class="stat"><strong>Parking</strong>Gratis en Las Negras</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="beach-card has-photo">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Cala del Plomo">
+          <img class="beach-photo active" src="assets/playas/plomo1.jpg" alt="Poza turquesa entre rocas en Cala del Plomo">
+          <img class="beach-photo" src="assets/playas/plomo2.jpg" alt="Cala del Plomo vista desde la duna">
+          <div class="beach-media-scrim"></div>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <h3>Cala del Plomo</h3>
+          <p class="beach-loc">Níjar</p>
+          <p class="beach-desc">Arena dorada rodeada de dunas fosilizadas, uno de los accesos más cómodos a una cala virgen de Cabo de Gata. Muy recomendable para snorkel.</p>
+          <div class="beach-stats">
+            <span class="stat"><strong>Dificultad</strong>Muy fácil</span>
+            <span class="stat"><strong>Distancia</strong>200-300 m · 2-3 min</span>
+            <span class="stat"><strong>Parking</strong>Gratis</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="beach-card has-photo">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Playazo de Rodalquilar">
+          <img class="beach-photo active" src="assets/playas/rodalquilar1.jpg" alt="Playazo de Rodalquilar">
+          <img class="beach-photo" src="assets/playas/rodalquilar2.jpg" alt="Costa junto al Castillo de San Ramón, Rodalquilar">
+          <div class="beach-media-scrim"></div>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <h3>Playazo de Rodalquilar</h3>
+          <p class="beach-loc">Níjar</p>
+          <p class="beach-desc">Playa virgen presidida por el Castillo de San Ramón, sobre una duna fósil. Entrada de agua progresiva, ideal para ir con niños, y a veces hay chiringuito &mdash; algo poco habitual por aquí.</p>
+          <div class="beach-stats">
+            <span class="stat"><strong>Dificultad</strong>Muy fácil</span>
+            <span class="stat"><strong>Distancia</strong>20-50 m · 1-2 min</span>
+            <span class="stat"><strong>Parking</strong>Gratis</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="beach-note"><strong>Mónsul y Genoveses en verano (20 jun&ndash;27 sep 2026):</strong> barrera abierta de 08:00 a 11:00, 14:00 a 16:30 y 18:30 a 20:00; cerrada el resto del tiempo. Si se llena el aforo, hay que ir andando, en bici o en autobús desde San José.</p>
+  </section>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Cerrar">&times;</button>
+    <button class="lb-arrow lb-prev" id="lbPrev" aria-label="Foto anterior">&#8249;</button>
+    <div class="lb-content">
+      <img class="lb-image" id="lbImage" src="" alt="">
+      <div class="lb-caption">
+        <h3 id="lbTitle"></h3>
+        <p class="beach-loc" id="lbLoc"></p>
+        <p id="lbDesc"></p>
+      </div>
+    </div>
+    <button class="lb-arrow lb-next" id="lbNext" aria-label="Foto siguiente">&#8250;</button>
+  </div>
+
+  <section class="playas" id="pueblos">
+    <div class="section-head">
+      <p class="teaser-tag">02 &middot; Pueblos</p>
+      <h2>Ocho pueblos de visita obligatoria</h2>
+      <p>Como un cuaderno de viaje: un sello con el carácter de cada sitio, la valoración y lo que no os podéis perder.</p>
+    </div>
+
+    <div class="beach-grid town-grid">
+
+      <article class="beach-card town-card">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Agua Amarga">
+          <div class="town-washi"></div>
+          <img class="beach-photo active" src="assets/pueblos/amag1.jpg" alt="Agua Amarga, pueblo blanco junto al mar">
+          <img class="beach-photo" src="assets/pueblos/amarga2.jpg" alt="Calle de Agua Amarga al atardecer">
+          <div class="beach-media-scrim"></div>
+          <span class="town-stamp">Playero</span>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <div class="town-head">
+            <h3>Agua Amarga</h3>
+            <span class="sun-rating" aria-label="5 de 5 soles">
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <span class="favorite-badge">La joya de la costa</span>
+          <div class="town-tags">
+            <span class="town-tag">Pueblo blanco cuidado</span>
+            <span class="town-tag">Playa tranquila</span>
+            <span class="town-tag">Paseo con restaurantes</span>
+            <span class="town-tag">Atardeceres</span>
+            <span class="town-tag">Helado en Helados del Desierto</span>
+            <span class="town-tag">Base para Enmedio y Plomo</span>
+          </div>
+          <p class="town-note">Imprescindible.</p>
+        </div>
+      </article>
+
+      <article class="beach-card town-card">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Las Negras">
+          <div class="town-washi"></div>
+          <img class="beach-photo active" src="assets/pueblos/lasnegras1.jpg" alt="Las Negras, pueblo pesquero">
+          <img class="beach-photo" src="assets/pueblos/lasnegras2.jpg" alt="Vista del puerto de Las Negras">
+          <div class="beach-media-scrim"></div>
+          <span class="town-stamp">Pesquero</span>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <div class="town-head">
+            <h3>Las Negras</h3>
+            <span class="sun-rating" aria-label="5 de 5 soles">
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="town-tags">
+            <span class="town-tag">Pueblo pesquero con encanto</span>
+            <span class="town-tag">Ambiente bohemio</span>
+            <span class="town-tag">Buenos restaurantes</span>
+            <span class="town-tag">Barcos a San Pedro</span>
+          </div>
+          <p class="town-note">Perfecto para cenar tras un día de playa.</p>
+        </div>
+      </article>
+
+      <article class="beach-card town-card">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de San José">
+          <div class="town-washi"></div>
+          <img class="beach-photo active" src="assets/pueblos/sanjose1.jpg" alt="San José, Cabo de Gata">
+          <img class="beach-photo" src="assets/pueblos/sanjose2.jpg" alt="Puerto deportivo de San José">
+          <div class="beach-media-scrim"></div>
+          <span class="town-stamp">Puerto</span>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <div class="town-head">
+            <h3>San José</h3>
+            <span class="sun-rating" aria-label="5 de 5 soles">
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="town-tags">
+            <span class="town-tag">El más turístico del parque</span>
+            <span class="town-tag">Puerto deportivo</span>
+            <span class="town-tag">Bares y heladerías</span>
+            <span class="town-tag">Animado de noche</span>
+            <span class="town-tag">Salida a Mónsul y Genoveses</span>
+          </div>
+          <p class="town-note">Ideal para pasar una tarde.</p>
+        </div>
+      </article>
+
+      <article class="beach-card town-card">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Mojácar Pueblo">
+          <div class="town-washi"></div>
+          <img class="beach-photo active" src="assets/pueblos/mojacar1.jpg" alt="Mojácar Pueblo al atardecer">
+          <img class="beach-photo" src="assets/pueblos/mojacar2.jpg" alt="Calle blanca de Mojácar con puerta azul">
+          <div class="beach-media-scrim"></div>
+          <span class="town-stamp">Mirador</span>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <div class="town-head">
+            <h3>Mojácar Pueblo</h3>
+            <span class="sun-rating" aria-label="5 de 5 soles">
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="town-tags">
+            <span class="town-tag">De los pueblos blancos más bonitos de Andalucía</span>
+            <span class="town-tag">Calles con flores</span>
+            <span class="town-tag">Miradores espectaculares</span>
+            <span class="town-tag">Artesanía y terrazas</span>
+            <span class="town-tag">Noches preciosas</span>
+          </div>
+          <p class="town-note">Está fuera del Parque Natural, pero merece muchísimo la pena.</p>
+        </div>
+      </article>
+
+      <article class="beach-card town-card">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Rodalquilar">
+          <div class="town-washi"></div>
+          <img class="beach-photo active" src="assets/pueblos/rodalquilarpueblo1.jpg" alt="Rodalquilar, antiguo pueblo minero">
+          <img class="beach-photo" src="assets/pueblos/rodalquilarpueblo2.jpg" alt="Calle de Rodalquilar">
+          <div class="beach-media-scrim"></div>
+          <span class="town-stamp">Minero</span>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <div class="town-head">
+            <h3>Rodalquilar</h3>
+            <span class="sun-rating" aria-label="4 de 5 soles">
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-empty" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="town-tags">
+            <span class="town-tag">Antiguo pueblo minero</span>
+            <span class="town-tag">Muy tranquilo</span>
+            <span class="town-tag">Junto al Playazo</span>
+            <span class="town-tag">Jardín Botánico y minas</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="beach-card town-card">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de La Isleta del Moro">
+          <div class="town-washi"></div>
+          <img class="beach-photo active" src="assets/pueblos/isleta1.jpg" alt="La Isleta del Moro, pueblo pesquero">
+          <img class="beach-photo" src="assets/pueblos/isleta2.jpg" alt="Vista aérea de La Isleta del Moro">
+          <div class="beach-media-scrim"></div>
+          <span class="town-stamp">Marinero</span>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <div class="town-head">
+            <h3>La Isleta del Moro</h3>
+            <span class="sun-rating" aria-label="4 de 5 soles">
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-empty" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="town-tags">
+            <span class="town-tag">Pequeño pueblo pesquero</span>
+            <span class="town-tag">Muy auténtico</span>
+            <span class="town-tag">Pescado y marisco</span>
+            <span class="town-tag">Vistas desde el puerto</span>
+          </div>
+          <p class="town-note">Perfecto para comer.</p>
+        </div>
+      </article>
+
+      <article class="beach-card town-card">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Níjar">
+          <div class="town-washi"></div>
+          <img class="beach-photo active" src="assets/pueblos/nijar1.jpg" alt="Casco histórico de Níjar">
+          <img class="beach-photo" src="assets/pueblos/nijar2.jpg" alt="Calle de Níjar con cerámica tradicional">
+          <div class="beach-media-scrim"></div>
+          <span class="town-stamp">Cerámica</span>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <div class="town-head">
+            <h3>Níjar</h3>
+            <span class="sun-rating" aria-label="4 de 5 soles">
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-empty" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="town-tags">
+            <span class="town-tag">De los más bonitos del interior</span>
+            <span class="town-tag">Cerámica y jarapas</span>
+            <span class="town-tag">Casco histórico agradable</span>
+          </div>
+          <p class="town-note">Ideal para una excursión si os alejáis de la costa.</p>
+        </div>
+      </article>
+
+      <article class="beach-card town-card">
+        <div class="beach-media" tabindex="0" role="button" aria-label="Ver fotos de Vícar">
+          <div class="town-washi"></div>
+          <img class="beach-photo active" src="assets/pueblos/vicar1.jpg" alt="Mural en las calles de Vícar">
+          <img class="beach-photo" src="assets/pueblos/vicar2.jpg" alt="Arte urbano en Vícar Pueblo">
+          <div class="beach-media-scrim"></div>
+          <span class="town-stamp">Arte urbano</span>
+          <div class="beach-dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button></div>
+          <span class="beach-expand">Ver fotos ⤢</span>
+        </div>
+        <div class="beach-body">
+          <div class="town-head">
+            <h3>Vícar</h3>
+            <span class="sun-rating" aria-label="3 de 5 soles">
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-empty" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <svg class="sun sun-empty" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="town-tags">
+            <span class="town-tag">Vistas al poniente almeriense</span>
+            <span class="town-tag">Murales de gran formato</span>
+            <span class="town-tag">Iglesia de San Benito</span>
+            <span class="town-tag">Barranco de Carcáuz cerca</span>
+          </div>
+          <p class="town-note">Ideal para un paseo de 1-2 horas y descubrir un rincón distinto del interior.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="playas" id="restaurantes">
+    <div class="section-head">
+      <p class="teaser-tag">03 &middot; Restaurantes</p>
+      <h2>Dónde se come de verdad</h2>
+      <p>Dieciséis paradas entre tapeo, pescado y arroces, pueblo a pueblo. Toca en cada uno para desplegarlo.</p>
+    </div>
+
+    <div class="imprescindibles">
+      <h3>Mis imprescindibles de todo Almería</h3>
+      <div class="medal-row">
+        <span class="medal-item"><span class="medal-emoji">🥇</span> Casa Puga <em>(Almería)</em></span>
+        <span class="medal-item"><span class="medal-emoji">🥈</span> 4 Nudos <em>(San José)</em></span>
+        <span class="medal-item"><span class="medal-emoji">🥉</span> La Chumbera <em>(Agua Amarga)</em></span>
+        <span class="medal-item"><span class="medal-emoji">⭐</span> Sotavento <em>(Las Negras)</em></span>
+        <span class="medal-item"><span class="medal-emoji">⭐</span> Freiduría Marina <em>(Garrucha)</em></span>
+        <span class="medal-item"><span class="medal-emoji">⭐</span> COSMO <em>(Mojácar)</em></span>
+        <span class="medal-item"><span class="medal-emoji">⭐</span> Terraza Carmona <em>(Vera)</em></span>
+        <span class="medal-item"><span class="medal-emoji">⭐</span> Bodega y Mar <em>(Almería)</em></span>
+      </div>
+      <p class="imprescindibles-note">Opciones para tapear barato, comer pescado, arroces, carne y darte algún homenaje.</p>
+    </div>
+
+    <div class="restaurant-list">
+
+      <details class="town-restaurant" open>
+        <summary><span class="restaurant-emoji">🥘</span><span class="restaurant-name">Almería capital</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <h4>Tapas <span class="price-tag">económico, 10-20 €</span></h4>
+          <ul class="restaurant-items">
+            <li><strong>Casa Puga</strong> <span class="sun-rating" aria-label="5 de 5 soles"><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg></span><br>El clásico de Almería, con ambiente histórico. Imprescindibles: chérigan, ensaladilla y lomo.</li>
+            <li><strong>Taberna Nuestra Tierra</strong> <span class="sun-rating" aria-label="4 de 5 soles"><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-empty" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg></span><br>Tapas elaboradas, mucha variedad y muy céntrico.</li>
+            <li><strong>El Gato del Cabo</strong><br>Muy buena relación calidad-precio, con tapas incluidas con la bebida. Muy recomendado por los locales.</li>
+          </ul>
+          <h4>Comer</h4>
+          <ul class="restaurant-items">
+            <li><strong>Bodega y Mar</strong> <span class="sun-rating" aria-label="5 de 5 soles"><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg></span> <span class="price-tag">20-40 €</span></li>
+            <li><strong>AMOR Gastronomía</strong> <span class="sun-rating" aria-label="5 de 5 soles"><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg></span> <span class="price-tag">20-30 €</span></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🌴</span><span class="restaurant-name">San José</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <h4>Tapas</h4>
+          <ul class="restaurant-items">
+            <li><strong>Casa Pepe</strong><br>Muy famoso. Pescado y arroces.</li>
+          </ul>
+          <h4>Comer</h4>
+          <ul class="restaurant-items">
+            <li><strong>4 Nudos</strong> <span class="sun-rating" aria-label="5 de 5 soles"><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg></span><br>Uno de los mejores restaurantes del parque, con vistas al puerto.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🌊</span><span class="restaurant-name">Agua Amarga</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <h4>Comer</h4>
+          <ul class="restaurant-items">
+            <li><strong>Restaurante Aguamarga</strong> <span class="price-tag">Aljibe 19 · 20-30 €</span></li>
+            <li><strong>Asador La Chumbera</strong> <span class="sun-rating" aria-label="5 de 5 soles"><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg></span><br>Para darse un homenaje.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">⚓</span><span class="restaurant-name">Las Negras</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <h4>Tapas</h4>
+          <ul class="restaurant-items"><li><strong>El Manteca</strong></li></ul>
+          <h4>Comer</h4>
+          <ul class="restaurant-items">
+            <li><strong>Sotavento</strong><br>Arroces y pescado, con muy buenas vistas.</li>
+            <li><strong>La Polacra</strong><br>Muy de moda por su cocina a las brasas frente al mar.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🏖️</span><span class="restaurant-name">Rodalquilar</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <ul class="restaurant-items"><li><strong>La Tasquilla</strong></li><li><strong>El Cinto</strong></li></ul>
+          <p class="restaurant-note">Ideal para comer después del Playazo.</p>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🐟</span><span class="restaurant-name">La Isleta del Moro</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <ul class="restaurant-items"><li><strong>La Ola</strong></li><li><strong>Restaurante Isleta del Moro</strong></li></ul>
+          <p class="restaurant-note">Especialidad: pescado, gamba roja y arroz.</p>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🌅</span><span class="restaurant-name">Carboneras</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <ul class="restaurant-items"><li><strong>Asador Ajo y Guindilla</strong></li><li><strong>Restaurante Sagoni</strong></li></ul>
+          <p class="restaurant-note">Ideal tras visitar Playa de los Muertos.</p>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🦐</span><span class="restaurant-name">Garrucha</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <h4>Tapas</h4>
+          <ul class="restaurant-items"><li><strong>La Simona</strong></li><li><strong>El Cenachero</strong></li></ul>
+          <h4>Comer marisco</h4>
+          <ul class="restaurant-items">
+            <li><strong>Freiduría Marina</strong><br>Económico y muy famoso.</li>
+            <li><strong>Restaurante Escánez</strong></li>
+            <li><strong>La Dorina</strong></li>
+          </ul>
+          <p class="restaurant-note">Pasear: no te pierdas la Marina de Garrucha, perfecta para pasear al atardecer y cenar frente al puerto.</p>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🏰</span><span class="restaurant-name">Mojácar</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <h4>Tapas</h4>
+          <ul class="restaurant-items"><li><strong>Neptuno</strong></li></ul>
+          <h4>Comer</h4>
+          <ul class="restaurant-items"><li><strong>Restaurante COSMO</strong></li><li><strong>Aku Aku</strong></li><li><strong>El Antler</strong></li></ul>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🌺</span><span class="restaurant-name">Níjar</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <ul class="restaurant-items"><li><strong>La Glorieta</strong></li><li><strong>Restaurante Asador La Villa</strong></li></ul>
+          <p class="restaurant-note">Perfecto tras visitar el pueblo.</p>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🌄</span><span class="restaurant-name">Vícar</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <ul class="restaurant-items"><li><strong>Restaurante La Despensa</strong></li><li><strong>Restaurante Sierra de Gádor</strong></li></ul>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🌊</span><span class="restaurant-name">Cabo de Gata (pueblo)</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <ul class="restaurant-items"><li><strong>Bar Cabo de Gata</strong></li><li><strong>Restaurante Goleta</strong></li></ul>
+          <p class="restaurant-note">Perfectos tras visitar La Fabriquilla o el Faro.</p>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🏖️</span><span class="restaurant-name">Vera</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <ul class="restaurant-items">
+            <li><strong>Terraza Carmona</strong> <span class="sun-rating" aria-label="5 de 5 soles"><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="sun sun-filled" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4.2"/><path d="M10 1.2v2.3M10 16.5v2.3M1.2 10h2.3M16.5 10h2.3M4.2 4.2l1.6 1.6M14.2 14.2l1.6 1.6M15.8 4.2l-1.6 1.6M5.8 14.2l-1.6 1.6" stroke-width="1.5" stroke-linecap="round"/></svg></span></li>
+            <li><strong>Freiduría Marina</strong><br>Si no quieres ir hasta Garrucha.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🌅</span><span class="restaurant-name">Roquetas de Mar</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <h4>Tapas</h4>
+          <ul class="restaurant-items"><li><strong>Taberna Milena</strong></li><li><strong>El Rescoldo</strong></li></ul>
+          <h4>Comer</h4>
+          <ul class="restaurant-items">
+            <li><strong>Chiringuito El Ancla</strong></li>
+            <li><strong>Restaurante Alejandro</strong><br>Alta cocina.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">🌴</span><span class="restaurant-name">Aguadulce</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <ul class="restaurant-items"><li><strong>Los Mariscos</strong></li><li><strong>La Huerta Tapas</strong></li><li><strong>Vinatería La Cava</strong></li></ul>
+        </div>
+      </details>
+
+      <details class="town-restaurant">
+        <summary><span class="restaurant-emoji">⛰️</span><span class="restaurant-name">Berja</span><span class="restaurant-toggle">＋</span></summary>
+        <div class="restaurant-body">
+          <ul class="restaurant-items"><li><strong>Restaurante Villavieja</strong></li><li><strong>Mesón Alpujarreño</strong></li><li><strong>Casa Palaciega</strong></li></ul>
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <svg class="indalo-mark small" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M12 10 C 12 4, 48 4, 48 10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="30" y1="10" x2="30" y2="20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="30" cy="26" r="5" stroke="currentColor" stroke-width="2.5"/>
+    <line x1="30" y1="31" x2="30" y2="48" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="30" y1="36" x2="18" y2="44" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="30" y1="36" x2="42" y2="44" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="30" y1="48" x2="20" y2="56" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="30" y1="48" x2="40" y2="56" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+  </svg>
+  <p>Hecha con cariño &middot; Almería, España</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
