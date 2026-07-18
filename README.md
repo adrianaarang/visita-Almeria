@@ -1,8 +1,8 @@
-# Almería a mano
+# Almería
 
 **Demo:** https://adrianaarang.github.io/visita-Almeria/
 
-Mi hermana me pidió ayuda para organizar su viaje a Almería, y en vez de mandarle un documento con enlaces sueltos, le hice esta página: una guía interactiva con las playas, los pueblos y los restaurantes que merece la pena visitar, cada uno con lo justo para decidir sin perderse en información de más.
+Mi hermana Paula me pidió ayuda para organizar su viaje a Almería, y en vez de mandarle un documento con enlaces sueltos, le hice esta página: una guía interactiva con las playas, los pueblos y los restaurantes que merece la pena visitar, cada uno con lo justo para decidir sin perderse en información de más.
 
 ## Qué incluye
 
